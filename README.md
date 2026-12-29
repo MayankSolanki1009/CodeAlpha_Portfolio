@@ -1,6 +1,6 @@
 # ✨ Personal Portfolio — Mayank Solanki
 
-A modern, responsive personal portfolio built with React and Tailwind CSS to showcase my technical skills, projects, interests, and development journey.
+A modern, personal portfolio built with React and Tailwind CSS to showcase my technical skills, projects, interests, and development journey.
 
 Designed with a minimal monochromatic aesthetic, featuring glassmorphism UI elements, smooth transitions, and an intuitive user experience.
 
