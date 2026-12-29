@@ -182,8 +182,8 @@ Use the following credentials to explore the dashboard:
 
 | Field | Demo Credentials |
 |---|---|
-| Email / Username | YOUR_DEMO_USERNAME |
-| Password | YOUR_DEMO_PASSWORD |
+| Email / Username | mayank |
+| Password | mayank |
 
 Replace the placeholders above with the actual credentials configured in the project.
 
@@ -226,9 +226,9 @@ Interested in frontend development, problem-solving, and building meaningful web
 ### Connect With Me
 
 - GitHub: https://github.com/MayankSolanki1009
-- LinkedIn: ADD_YOUR_LINKEDIN_URL
-- Instagram: ADD_YOUR_INSTAGRAM_URL
-- Email: ADD_YOUR_EMAIL
+- LinkedIn: https://www.linkedin.com/in/mayank-solanki-113a14386)
+- Instagram: 10_mynk
+- Email: mayanksolanki945@gmail.com
 
 ---
 
